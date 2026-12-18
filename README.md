@@ -1,6 +1,6 @@
 # Eshaa Venkatesh – Portfolio
 
-Four role-specific portfolio pages, each with its matching CV.
+Five role-specific portfolio pages, each with its matching CV.
 
 | Role | URL once published |
 |---|---|
@@ -8,6 +8,7 @@ Four role-specific portfolio pages, each with its matching CV.
 | Data Scientist | https://esha-ctrl.github.io/data-scientist/ |
 | Data Engineer | https://esha-ctrl.github.io/data-engineer/ |
 | AI Automation Engineer | https://esha-ctrl.github.io/ai-automation-engineer/ |
+| Forward Deployed AI Engineer | https://esha-ctrl.github.io/forward-deployed-engineer/ |
 
 ## Publish on GitHub Pages (free, about 5 minutes)
 
