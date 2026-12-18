@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eshaa Venkatesh Forward Deployed AI Engineer</title>
+<meta name="claude:search" content="A one-page personal portfolio for a forward deployed AI engineer, with a deep green hero, an animated deployment flow diagram and key career figures. Visitors read a five-stage deployment approach, project write-ups with measured results, work history, skills and contact links. Similar to a developer portfolio or online CV.">
+<meta name="description" content="Forward deployed AI engineer: I take AI agents from the first customer conversation to production, and stay with them after go-live.">
+<meta property="og:title" content="Eshaa Venkatesh, Forward Deployed AI Engineer"><meta property="og:description" content="Forward deployed AI engineer: I take AI agents from the first customer conversation to production, and stay with them after go-live.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* FDE page: same system as the other role pages, own palette (forest green + amber) and display face (Space Grotesk).
+   PICTURE the deployment flow, discovery to go-live, with the person-approves branch
+   VOICE  calm, exact work portfolio for recruiters and hiring managers; one palette and display face per role
+   IDEA   the record-tracking pipeline she built (Data Doctor): every item followed station by station
+   PICTURE live flow diagram for this role, tokens travelling, uncertain ones taking the review branch
+   COLOUR deep teal band, white ground, ink #14161a, mint and gold tokens; night #0d1416
+   TYPE   per role: Libre Caslon, Hanken Grotesk, Inter Tight or Libre Franklin display + matching text face
+   LAYOUT teal hero: name and focus across the top, flow full width beneath, real figures as a strip; ruled sections below */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1510);--ink:light-dark(#14161a,#e7eaee);--mut:light-dark(#545b61,#a3abb3);--rule:light-dark(#dfe3e6,color-mix(in srgb,#0b1510,#fff 12%));--teal:light-dark(#173d2c,#10291e);--band2:#0e2419;--tealink:light-dark(#1d6b45,#b6e88a);--mint:#c6ef8f;--gold:#ffb347;--soft:light-dark(#eff6f0,#11201a);--on1:#eaf4ec;--on2:#bcd6c4;--disp:"Space Grotesk",system-ui,sans-serif;--dw:400;--body:"Inter",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:var(--dw);letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--teal);color:#fff;padding-top:20px}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;justify-content:flex-end}
+.links{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{text-decoration:none;font-size:15px;padding:10px 0;opacity:.88}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font:600 15px var(--body);text-decoration:none;border:1.5px solid currentColor}
+.btn.fill{background:#fff;color:#173d2c;border-color:#fff}
+nav .btn{opacity:1;padding:0 16px}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-top:clamp(20px,4vw,48px)}
+h1{font-size:clamp(44px,7vw,84px)}
+.role{font:600 clamp(19px,2.2vw,24px)/1.3 var(--body);margin:14px 0 0}
+.focus{margin:4px 0 0;color:var(--on2);font-size:17px}
+.intro{margin:0;font-size:17px;color:var(--on1);max-width:46ch}
+.intro+p{margin:10px 0 0;color:var(--on2);font-size:15px}
+.fig{position:relative;height:290px;margin-top:clamp(20px,3vw,36px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font-family:var(--body)}
+.cap{margin:6px 0 0;color:var(--on2);font-size:15px;max-width:80ch}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 32px;margin-top:clamp(24px,3vw,40px);padding-top:22px;border-top:1px solid rgba(255,255,255,.25)}
+.fg b{display:block;font:var(--dw) clamp(32px,3.6vw,46px)/1 var(--disp);white-space:nowrap}
+.fg span{display:block;margin-top:8px;font-size:14px;color:var(--on2);line-height:1.4}
+h2{font-size:clamp(32px,4vw,46px);margin-bottom:8px}
+.lede{color:var(--mut);margin:0 0 20px;max-width:70ch}
+.proj{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:20px 48px;padding:30px 0;border-top:1px solid var(--rule)}
+.proj h3{font-size:clamp(24px,2.6vw,30px);margin:8px 0 6px}
+.stack{margin:0 0 10px;color:var(--mut);font-size:14px}
+ul{margin:0;padding-left:1.1em}
+li{margin:6px 0;max-width:72ch}
+li::marker{color:var(--tealink)}
+.st{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--soft);color:var(--tealink)}
+.st.done{background:var(--teal);color:#fff}
+.code{display:inline-block;margin-top:12px;font-weight:600;color:var(--tealink)}
+.pm{background:var(--soft);border-radius:8px;padding:20px 22px;align-self:start}
+.mk{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--mut)}
+.m{padding:10px 0;border-top:1px solid var(--rule)}
+.m:first-of-type{border-top:0}
+.m b{display:block;font:var(--dw) 32px/1.05 var(--disp);color:var(--tealink);white-space:nowrap}
+.m span{font-size:14px;color:var(--mut)}
+.alt{background:var(--soft)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:12px 48px;padding:28px 0;border-top:1px solid var(--rule)}
+.jh h3{font-size:24px}
+.jh p{margin:6px 0 0;color:var(--mut);font-size:15px}
+.jh .when{color:var(--ink);font-weight:600;white-space:nowrap}
+.jt{margin:0 0 6px;font-weight:600}
+.jb h4{margin:16px 0 2px;font-size:15px;font-weight:600;color:var(--tealink)}
+dl{margin:0}
+.sk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:6px 48px;padding:16px 0;border-top:1px solid var(--rule)}
+dt{font-weight:600}
+dd{margin:0;color:var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px 48px}
+.ed{padding:18px 0;border-top:1px solid var(--rule)}
+.ed h3{font-size:22px}
+.ed p{margin:6px 0 0}
+.mut{color:var(--mut);font-size:15px}
+.contact{background:var(--teal);color:#fff}
+.contact h2{color:#fff}
+.contact p{color:var(--on1);margin:0 0 6px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.mail{font-size:clamp(20px,2.4vw,26px);font-family:var(--disp);overflow-wrap:anywhere}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--mut)}
+.steps{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 24px;counter-reset:s}
+.steps>li{margin:0;max-width:none;padding:18px 0 0;border-top:3px solid var(--tealink);counter-increment:s}
+.steps>li::before{content:"0" counter(s);display:block;font:var(--dw) 30px/1 var(--disp);color:var(--tealink);margin-bottom:10px}
+.steps h3{font-size:21px;margin:0 0 8px}
+.steps p{margin:0 0 10px;font-size:15px}
+.steps .ev{color:var(--mut);font-size:14px;margin:0}
+.why{margin:12px 0 0;padding:12px 16px;border-left:3px solid var(--gold);background:var(--soft);font-size:15px;max-width:72ch}
+@media(max-width:1100px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px}}
+@media(max-width:900px){.top,.proj,.job,.sk,.two{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}.fig{height:470px}nav{justify-content:flex-start}nav .btn{order:-1}.links{flex-basis:100%;gap:0 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="hero band" id="top"><div class="wrap">
+<nav aria-label="Main"><div class="links"><a href="#approach">How I deploy</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><a class="btn fill" href="https://esha-ctrl.github.io/forward-deployed-engineer/Eshaa_Venkatesh_CV_Forward_Deployed_Engineer.pdf">Download CV</a></nav>
+<div class="top">
+  <div><h1>Eshaa Venkatesh</h1><p class="role">Forward Deployed AI Engineer</p><p class="focus">LLM Agents, Enterprise Integrations &amp; Production AI Systems</p></div>
+  <div><p class="intro">I take AI systems from the first customer conversation to production, and stay with them after go-live.</p><p>AI &amp; IT Engineer at Capmont, Munich. Previously technical consultant for 200+ enterprise customers at Blue Yonder. Open to relocation, available from February 2027.</p></div>
+</div>
+<div class="fig" id="flow" role="img" aria-label="Flow: Discover to Integrate to Build to Evaluate to Go live, with a branch where a person approves before go-live"><svg id="svg"></svg></div>
+<p class="cap">How I run a deployment: understand the workflow, connect to the systems the customer already has, build the agent, prove it with evals, and keep a person in the loop for what the agent should not decide alone.</p>
+<div class="figs"><div class="fg"><b>200+</b><span>enterprise customers I was the technical interface for</span></div><div class="fg"><b>100+</b><span>customer environments covered by Data Doctor</span></div><div class="fg"><b>&minus;40%</b><span>data errors after automatic reprocessing</span></div><div class="fg"><b>25+ h</b><span>manual work saved per week by my automation tools</span></div></div>
+</div></header>
+
+<main>
+<section class="band" id="approach"><div class="wrap">
+<h2>How I run a deployment</h2>
+<p class="lede">The five stages I work through with a customer team, and where I have done each one.</p>
+<ol class="steps">
+<li><h3>Discover and scope</h3><p>Map the real workflow with the people who run it, find where an agent saves time, and agree what "working" means before writing code.</p><p class="ev">Capmont: use-case scoping with business teams, AI workshops and demos. Blue Yonder: account reviews and escalations with 200+ customers.</p></li>
+<li><h3>Integrate</h3><p>Connect to the systems the customer already uses, with read-only access first and typed actions for anything that writes.</p><p class="ev">MCP servers, REST and SaaS APIs, Odoo ERP; API-based data exchange between enterprise platforms at Blue Yonder.</p></li>
+<li><h3>Build</h3><p>Agents with tool calling, RAG over messy and multilingual documents, and a hand-off to a person for cases the agent should not resolve alone.</p><p class="ev">LangGraph, Claude, GPT, Gemini, pgvector, Qdrant, FastAPI, React/TypeScript.</p></li>
+<li><h3>Evaluate and gate</h3><p>Test suites, LLM-as-a-judge, hallucination and prompt-injection checks, and A/B tests on prompts and models before anything reaches users.</p><p class="ev">Langfuse, Arize Phoenix, OpenTelemetry; evals in CI on my own projects.</p></li>
+<li><h3>Go live and hand over</h3><p>Monitor quality, latency, cost and drift, secure the deployment, and leave runbooks so the customer team can run it without me.</p><p class="ev">Azure App Service with Entra ID SSO, backups and a disaster recovery plan; AI-workflow playbooks; 14 interns mentored.</p></li>
+</ol>
+</div></section>
+
+<section class="band alt" id="projects"><div class="wrap">
+<h2>Selected projects</h2>
+<p class="lede">Four projects chosen for forward deployed work. Each one shows a problem a customer would bring, and how I measured whether the solution was good enough to ship.</p>
+<article class="proj">
+  <div class="pl"><span class="st done">Built</span><h3>Supply Chain Exception Resolver</h3><p class="stack">LangGraph, MCP, Odoo, FastAPI, React/TypeScript, PostgreSQL, Langfuse</p>
+  <ul><li>AI agents investigate simulated supply chain exceptions (late shipments, stock mismatches, customer order changes) in a real Odoo ERP through read-only MCP tools and propose typed fixes. A deterministic policy engine and single-use approval tokens, enforced in code, decide what runs; everything else waits for a person in a React approval UI, with a full audit trail and Langfuse tracing.</li><li>On 120 held-out simulated cases: 98.3% correct actions at &euro;0.013 per case (p95 11.0 s), and 0 unsafe executions across 40 prompt-injection attacks. A supervisor-plus-specialists design was measured against a single agent and did not beat it (1.7 points lower, 12% more cost), so the single agent stays.</li></ul>
+  <p class="why"><b>At a customer:</b> this is the shape of most agent deployments: an agent working inside a live ERP, with read-only tools, typed actions and a person approving anything risky.</p>
+  <p class="stack"><a href="https://esha-ctrl.github.io/exception-resolver/replay/" style="text-decoration:underline">Live demo</a> &middot; <a href="https://github.com/Esha-ctrl/exception-resolver" style="text-decoration:underline">Code and results</a></p></div>
+  <div class="pm"><p class="mk">Results (held-out test set)</p><div class="m"><b>98.3%</b><span>correct actions, 120 simulated cases</span></div><div class="m"><b>0</b><span>unsafe executions, 40 injection attacks</span></div><div class="m"><b>&euro;0.013</b><span>per case</span></div></div>
+</article><article class="proj">
+  <div class="pl"><span class="st">Improving</span><h3>EU AI Act Compliance Middleware for LLM Agents</h3><p class="stack">Python, FastAPI, LangGraph, OpenTelemetry, PostgreSQL</p>
+  <ul><li>Open-source middleware that classifies AI-system risk under the EU AI Act, generates technical documentation and logs prompts, tool calls, data sources and human-oversight decisions for audit.</li><li>Plugs into existing LangGraph and FastAPI apps with under 15 ms overhead per request; includes PII redaction and retention policies for GDPR.</li></ul>
+  <p class="why"><b>At a customer:</b> European enterprises, banks and insurers ask for audit logs and AI Act documentation before an agent goes live. This adds them without rebuilding the app.</p></div>
+  <div class="pm"><p class="mk">Target results</p><div class="m"><b>&lt;15 ms</b><span>overhead per request</span></div><div class="m"><b>GDPR</b><span>PII redaction built in</span></div><div class="m"><b>Open source</b><span>LangGraph and FastAPI</span></div></div>
+</article><article class="proj">
+  <div class="pl"><span class="st done">Built</span><h3>Resilient Product Search &ndash; Hybrid Retrieval &amp; Learning to Rank</h3><p class="stack">PostgreSQL (BM25 + pgvector), LightGBM, PyTorch, ONNX Runtime, FastAPI, MLflow, OpenTelemetry, Grafana</p>
+  <ul><li>Product search over 150K products from Amazon's Shopping Queries dataset: keyword and vector retrieval in one PostgreSQL database, rank fusion and LightGBM learning to rank. Every stage has a timeout, a circuit breaker and a fallback, and the embedding model can be swapped under live traffic with zero downtime.</li><li>On 2,000 held-out queries: NDCG@10 6% above the BM25 baseline (0.739 vs 0.697) and 73% of relevant products in the top 100 (vs 62%). Every addition had to beat the version before it with a paired bootstrap confidence interval; a cross-encoder reranker was rejected (lower quality, twice the p95 latency).</li></ul>
+  <p class="why"><b>At a customer:</b> retrieval that keeps working when a dependency fails, and a model upgrade that doesn't need a maintenance window.</p>
+  <p class="stack"><a href="https://esha-ctrl.github.io/resilient-product-search/" style="text-decoration:underline">Live demo</a> &middot; <a href="https://esha-ctrl.github.io/resilient-product-search/dashboard/" style="text-decoration:underline">Results dashboard</a> &middot; <a href="https://github.com/Esha-ctrl/resilient-product-search" style="text-decoration:underline">Code and results</a></p></div>
+  <div class="pm"><p class="mk">Results (held-out test set)</p><div class="m"><b>+6%</b><span>ranking quality vs. BM25 (NDCG@10)</span></div><div class="m"><b>73%</b><span>recall@100, vs. 62% for BM25</span></div><div class="m"><b>212 ms</b><span>p95 latency</span></div></div>
+</article><article class="proj">
+  <div class="pl"><span class="st">Improving</span><h3>Distilled Domain LLM for Document Extraction</h3><p class="stack">PyTorch, Hugging Face PEFT/TRL, QLoRA, DPO, vLLM, Kubernetes, MLflow</p>
+  <ul><li>Distilled a frontier model into a 7B open model for document extraction (QLoRA + DPO); compared prompting, LoRA, LoRA+DPO and AWQ quantisation on accuracy, cost and latency.</li><li>Reached 96% of the frontier model's accuracy at 92% lower cost; served with vLLM on Kubernetes at 120 req/s, p95 latency 380 ms; model and dataset published on Hugging Face.</li></ul>
+  <p class="why"><b>At a customer:</b> an option for teams that need lower cost per document, or a model that runs inside their own infrastructure.</p></div>
+  <div class="pm"><p class="mk">Target results</p><div class="m"><b>96%</b><span>of frontier-model accuracy</span></div><div class="m"><b>92%</b><span>lower cost</span></div><div class="m"><b>380 ms</b><span>p95 latency</span></div></div>
+</article>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+<h2>Experience</h2>
+<p class="lede">Nearly 4 years between engineering and the people who use the system: enterprise customers at Blue Yonder, business teams at Capmont.</p>
+<div class="job"><div class="jh"><h3>CAPMONT GERMANY GMBH</h3><p>Munich, Germany</p><p class="when">March 2026 – Present</p></div>
+<div class="jb"><p class="jt">AI &amp; IT Engineer (Working Student Mar – Sep 2026, Intern since Oct 2026)</p><ul><li>Own AI projects end to end, from scoping use cases with business teams to production; drive company-wide AI adoption through workshops and demos that turn team workflows into agent use cases.</li><li>Build LLM-powered assistants and agents (Claude, GPT, Gemini) that handle multi-turn conversations, detect user intent and execute actions through APIs, connected data sources and MCP servers, with hand-off to a person for cases the agent should not resolve alone.</li><li>Build RAG, document-intelligence and knowledge-search tools for investment and operational processes, using embeddings, vector search, prompt engineering and fine-tuning for accurate answers over multilingual and noisy inputs.</li><li>Design offline and online LLM evaluation (benchmark test suites, LLM-as-a-judge, hallucination and policy-compliance checks, response-safety guardrails) and run A/B tests on model and prompt variants before rollout.</li><li>Operationalise ML and AI models (OpenAI, Azure AI, Google Cloud ML) with production monitoring for quality, latency, cost and drift; build classification models with confidence thresholds that decide when a request is resolved automatically and when it goes to a human reviewer.</li><li>Deployed and secured an internal Python/Flask app on Azure App Service with Entra ID single sign-on, group-based access control, automated backups and a disaster recovery plan.</li></ul></div></div><div class="job"><div class="jh"><h3>BLUE YONDER (supply chain software)</h3><p>Bangalore, India</p><p class="when">Jan 2022 – Oct 2024</p></div>
+<div class="jb"><p class="jt">ML &amp; Automation Engineer – Technical Consultant, Cloud Solutions (progressed from intern)</p><h4>Customer delivery</h4><ul><li>Technical interface between 200+ enterprise customers, including multi-site retail chains, and engineering in global Agile teams: installation, configuration, account reviews and escalations through to resolution.</li><li>Explained AI workflows, risks and operational impact to non-technical stakeholders through demos, presentations and playbooks; worked with business, legal and IT teams on data usage and compliance.</li></ul><h4>Automation across customer environments</h4><ul><li>Built and owned Data Doctor, a Python system that tracked every record from staging to downstream hand-off and automatically reprocessed recoverable failures across 100+ customer environments, surfacing the rest with their root cause and reducing data errors by 40%.</li><li>Built Python, SQL and Bash automation scripts and API-based services for data exchange between enterprise platforms; adopted as the team standard, saving 25+ hours of manual work per week.</li></ul><h4>Cloud and data platforms</h4><ul><li>Executed Azure cloud migration and deployment: 35% fewer operational incidents and 50% better deployment efficiency; led root-cause analysis that cut recurring incidents by 18%.</li><li>Maintained and optimised Control-M-orchestrated ETL pipelines on Azure for WMS and TMS systems processing 500K+ records daily, improving analytics performance by ~40%; mentored 14 interns.</li></ul></div></div>
+</div></section>
+
+<section class="band alt" id="skills"><div class="wrap">
+<h2>Skills</h2>
+<dl><div class='sk'><dt>LLMs and agents</dt><dd>AI agents with tool calling, multi-agent systems, MCP servers, LangGraph, LangChain, LiteLLM, human-in-the-loop, intent detection, prompt engineering; OpenAI, Claude, Gemini, Azure AI, open models (Llama, Qwen)</dd></div><div class='sk'><dt>RAG and NLP</dt><dd>retrieval-augmented generation, hybrid search and reranking, embeddings, vector databases (pgvector, Qdrant), document intelligence (Docling, Azure Document Intelligence), multilingual text</dd></div><div class='sk'><dt>Fine-tuning and serving</dt><dd>PyTorch, Hugging Face (Transformers, PEFT, TRL), LoRA/QLoRA, DPO, distillation, quantisation, vLLM, scikit-learn, TensorFlow</dd></div><div class='sk'><dt>Evaluation and safety</dt><dd>offline and online LLM evaluation, LLM-as-a-judge, hallucination and groundedness checks, guardrails, prompt-injection testing, A/B testing, Arize Phoenix, Langfuse, OpenTelemetry</dd></div><div class='sk'><dt>Engineering and MLOps</dt><dd>Python (FastAPI, Pydantic, Flask), TypeScript, React, REST APIs, SaaS API integrations, ERP integration (Odoo), microservices, Temporal, Docker, Kubernetes, CI/CD (GitHub Actions), pytest, Git; SQL, Bash, PostgreSQL, Databricks, Airflow, Control-M; Azure, AWS, Google Cloud</dd></div><div class='sk'><dt>Governance and ways of working</dt><dd>customer discovery and use-case scoping, workshops and demos, runbooks and playbooks; EU AI Act, GDPR; Claude Code, Cursor, GitHub Copilot, code review</dd></div></dl>
+</div></section>
+
+<section class="band" id="education"><div class="wrap two">
+<div><h2>Education</h2><div class='ed'><h3>HSB Hochschule Bremen – International Graduate Center</h3><p>MBA, Business Management &amp; Digital Transformation (grade 1.4) | Expected February 2027</p><p class='mut'>Bremen, Germany</p></div><div class='ed'><h3>BMS College of Engineering</h3><p>B.E. Electronics (grade 1.43), focus on Python, ML and Deep Learning | Aug 2018 – Aug 2022</p><p class='mut'>Bangalore, India</p></div></div>
+<div><h2>Languages</h2><div class="ed"><p>English (C2), German (B1, actively improving), Hindi, Tamil, Kannada (C2)</p></div></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Based in Munich, open to relocation. Available from February 2027.</p>
+<p class="mail">eshaavenkatesh3@gmail.com</p>
+<p>+49 15219446911</p>
+<div class="row"><a class="btn fill" href="mailto:eshaavenkatesh3@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/eshaa-venkatesh-90bbb71b7">LinkedIn</a>
+<a class="btn" href="https://github.com/Esha-ctrl">GitHub</a>
+<a class="btn" href="https://esha-ctrl.github.io/forward-deployed-engineer/Eshaa_Venkatesh_CV_Forward_Deployed_Engineer.pdf">Download CV (PDF)</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">Eshaa Venkatesh, Forward Deployed AI Engineer. Munich, Germany.</div></footer>
+
+<script>
+{
+const F = {"st": [["Discover", "workflow mapping"], ["Integrate", "APIs, MCP, ERP"], ["Build", "agents, RAG"], ["Evaluate", "evals, guardrails"], ["Go live", "monitoring, runbook"]], "a": 3, "b": 4, "lab": "Person approves", "cap": ""};
+const s = document.getElementById('svg');
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let R = null, toks = [], last = 0, spawn = 0, n = 0;
+const len = p => { let L = [0]; for (let i = 1; i < p.length; i++) L.push(L[i-1] + Math.hypot(p[i][0]-p[i-1][0], p[i][1]-p[i-1][1])); return L; };
+const at = (p, L, d) => { let i = 1; while (i < p.length - 1 && L[i] < d) i++; const t = Math.min(1, Math.max(0, (d - L[i-1]) / ((L[i] - L[i-1]) || 1))); return [p[i-1][0] + (p[i][0]-p[i-1][0])*t, p[i-1][1] + (p[i][1]-p[i-1][1])*t]; };
+function draw() {
+  const W = s.clientWidth, H = s.clientHeight, k = F.st.length, v = W < 520;
+  let N, br;
+  if (!v) {
+    const m = Math.max(48, W * .07), y = 118, y2 = 232;
+    N = F.st.map((_, i) => [m + i * (W - 2*m) / (k - 1), y]);
+    br = [N[F.a], [N[F.a][0], y2], [N[F.b][0], y2], N[F.b]];
+  } else {
+    const x = 66, t = 26, b = H - 30, x2 = 24;
+    N = F.st.map((_, i) => [x, t + i * (b - t) / (k - 1)]);
+    br = [N[F.a], [x2, N[F.a][1]], [x2, N[F.b][1]], N[F.b]];
+  }
+  const main = N.slice();
+  const route = N.slice(0, F.a + 1).concat(br.slice(1, 3), N.slice(F.b));
+  R = { main, mL: len(main), route, rL: len(route) };
+  const gap = (W - 2 * Math.max(48, W*.07)) / (k - 1), cap = !v && gap > 150;
+  const mid = [(br[1][0] + br[2][0]) / 2, (br[1][1] + br[2][1]) / 2];
+  let h = `<polyline points="${main.map(p => p.join(',')).join(' ')}" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="2"/>`;
+  h += `<polyline points="${br.map(p => p.join(',')).join(' ')}" fill="none" stroke="var(--gold)" stroke-opacity=".75" stroke-width="2" stroke-dasharray="5 6" stroke-linejoin="round"/>`;
+  N.forEach((p, i) => {
+    h += `<circle cx="${p[0]}" cy="${p[1]}" r="15" fill="var(--teal)" stroke="#fff" stroke-width="2"/><circle cx="${p[0]}" cy="${p[1]}" r="5" fill="#fff"/>`;
+    const [nm, cp] = F.st[i];
+    if (!v) {
+      const anc = i === 0 ? 'start' : i === k - 1 ? 'end' : 'middle', dx = i === 0 ? -15 : i === k - 1 ? 15 : 0;
+      h += `<text x="${p[0]+dx}" y="${p[1] - (cap ? 52 : 34)}" text-anchor="${anc}" fill="#fff" font-size="16" font-weight="600">${esc(nm)}</text>`;
+      if (cap) h += `<text x="${p[0]+dx}" y="${p[1] - 32}" text-anchor="${anc}" fill="var(--on2)" font-size="14">${esc(cp)}</text>`;
+    } else {
+      h += `<text x="${p[0] + 28}" y="${p[1] - 2}" fill="#fff" font-size="16" font-weight="600">${esc(nm)}</text><text x="${p[0] + 28}" y="${p[1] + 17}" fill="var(--on2)" font-size="14">${esc(cp)}</text>`;
+    }
+  });
+  if (!v) {
+    const tw = F.lab.length * 7.6 + 28;
+    h += `<rect x="${mid[0] - tw/2}" y="${mid[1] - 16}" width="${tw}" height="32" rx="16" fill="var(--band2)" stroke="var(--gold)" stroke-width="1.5"/><text x="${mid[0]}" y="${mid[1] + 5}" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">${esc(F.lab)}</text>`;
+  } else {
+    h += `<text transform="translate(${mid[0] - 8},${mid[1]}) rotate(-90)" text-anchor="middle" fill="var(--gold)" font-size="14" font-weight="600">${esc(F.lab)}</text>`;
+  }
+  h += '<g id="tk"></g>';
+  s.innerHTML = h;
+  if (still) {
+    const g = s.querySelector('#tk'); let t = '';
+    [.12, .3, .52, .7, .9].forEach(f => { const [x, y] = at(R.main, R.mL, f * R.mL[R.mL.length-1]); t += `<circle cx="${x}" cy="${y}" r="5" fill="var(--mint)"/>`; });
+    const [bx, by] = at(br, len(br), len(br)[3] * .5); t += `<circle cx="${bx}" cy="${by}" r="5" fill="var(--gold)"/>`;
+    g.innerHTML = t;
+  }
+}
+function tick(now) {
+  const dt = Math.min(.05, (now - last) / 1000 || 0); last = now; spawn -= dt;
+  if (spawn <= 0) { toks.push({ d: 0, b: (n++ % 4) === 2 }); spawn = .7; }
+  const g = s.querySelector('#tk'); let t = '';
+  const sp = Math.max(70, s.clientWidth / 9);
+  toks.forEach(o => o.d += sp * dt);
+  toks = toks.filter(o => o.d < (o.b ? R.rL[R.rL.length-1] : R.mL[R.mL.length-1]));
+  toks.forEach(o => { const [x, y] = o.b ? at(R.route, R.rL, o.d) : at(R.main, R.mL, o.d); t += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="${o.b ? 'var(--gold)' : 'var(--mint)'}"/>`; });
+  if (g) g.innerHTML = t;
+  requestAnimationFrame(tick);
+}
+const ro = new ResizeObserver(draw); ro.observe(s);
+draw();
+if (!still) requestAnimationFrame(tick);
+}
+</script>
+</body></html>
