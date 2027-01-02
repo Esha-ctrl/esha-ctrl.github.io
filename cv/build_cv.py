@@ -41,11 +41,6 @@ SEARCH_DOT = (SEARCH_TITLE, SEARCH_STACK, [SEARCH_B1,
     "On 2,000 held-out queries: NDCG@10 6% above the BM25 baseline and recall@100 73% vs 62%, at 212 ms p95 latency. Every addition had to beat its predecessor with a bootstrap confidence interval; a cross-encoder reranker was rejected for lower quality and doubled latency."])
 SEARCH_SEMI = (SEARCH_TITLE, SEARCH_STACK, [SEARCH_B1,
     "On 2,000 held-out queries: NDCG@10 6% above the BM25 baseline and recall@100 73% vs 62%, at 212 ms p95 latency; every addition had to beat its predecessor with a bootstrap confidence interval; a cross-encoder reranker was rejected for lower quality and doubled latency."])
-DISTILLED = ("Distilled Domain LLM for Document Extraction",
-             "PyTorch, Hugging Face PEFT/TRL, QLoRA, DPO, vLLM, Kubernetes, MLflow", [
-    "Distilled a frontier model into a 7B open model for document extraction (QLoRA + DPO); compared prompting, LoRA, LoRA+DPO and AWQ quantisation on accuracy, cost and latency.",
-    "Reached 96% of the frontier model's accuracy at 92% lower cost; served with vLLM on Kubernetes at 120 req/s, p95 latency 380 ms; model and dataset published on Hugging Face.",
-])
 SCALESIGHT = ("ScaleSight – Where AI-Built Web Apps Break Under Load",
               "Python, tree-sitter, Docker, PostgreSQL, Locust, Claude API, Streamlit", [
     "Reads an AI-built Node.js app, predicts which endpoint breaks first under load and why, explains each problem with Claude and checks every prediction with a stepped load test on a local Docker copy; rule-based analysers and a capacity model decide, the LLM only explains.",
@@ -95,7 +90,7 @@ CVS = {
             "Technical interface between 200+ enterprise customers and engineering in global Agile teams; worked with business, legal and IT teams on data usage and compliance, wrote AI-workflow playbooks and mentored 14 interns.",
             DD_1, DD_2, SCRIPTS, AZURE, ETL,
         ],
-        projects=[RESOLVER, SEARCH_SEMI, TWM, DISTILLED, EU_FDE],
+        projects=[RESOLVER, SEARCH_SEMI, TWM, EU_FDE],
     ),
     "ai-engineer/Eshaa_Venkatesh_CV_AI_Engineer.pdf": dict(
         role="AI Engineer – LLM Agents, RAG, Fine-Tuning & Production AI Systems",
