@@ -46,6 +46,11 @@ DISTILLED = ("Distilled Domain LLM for Document Extraction",
     "Distilled a frontier model into a 7B open model for document extraction (QLoRA + DPO); compared prompting, LoRA, LoRA+DPO and AWQ quantisation on accuracy, cost and latency.",
     "Reached 96% of the frontier model's accuracy at 92% lower cost; served with vLLM on Kubernetes at 120 req/s, p95 latency 380 ms; model and dataset published on Hugging Face.",
 ])
+SCALESIGHT = ("ScaleSight – Where AI-Built Web Apps Break Under Load",
+              "Python, tree-sitter, Docker, PostgreSQL, Locust, Claude API, Streamlit", [
+    "Reads an AI-built Node.js app, predicts which endpoint breaks first under load and why, explains each problem with Claude and checks every prediction with a stepped load test on a local Docker copy; rule-based analysers and a capacity model decide, the LLM only explains.",
+    "On 7 open-source apps: all 27 endpoints broke within 2× of the predicted load; an LLM reading the code found more of 84 labelled problems than my rules (62% vs 24%), and only 8 of 37 suggested fixes were safe as written.",
+])
 EU_B1 = "Open-source middleware that classifies AI-system risk under the EU AI Act, generates technical documentation and logs prompts, tool calls, data sources and human-oversight decisions for audit."
 EU_TITLE, EU_STACK = "EU AI Act Compliance Middleware for LLM Agents", "Python, FastAPI, LangGraph, OpenTelemetry, PostgreSQL"
 EU_FDE = (EU_TITLE, EU_STACK, [EU_B1, "Plugs into existing LangGraph and FastAPI apps with under 15 ms overhead per request; includes PII redaction and retention policies for GDPR."])
@@ -112,7 +117,7 @@ CVS = {
             DD_1, DD_2, SCRIPTS, AZURE, ETL,
             "Supported 200+ enterprise customers as technical interface to engineering in global Agile teams; worked with business, legal and IT teams on data usage and compliance; wrote AI-workflow playbooks and mentored 14 interns.",
         ],
-        projects=[RESOLVER, SEARCH_DOT, TWM, DISTILLED],
+        projects=[RESOLVER, SEARCH_DOT, TWM, SCALESIGHT],
     ),
     "data-scientist/Eshaa_Venkatesh_CV_Data_Scientist.pdf": dict(
         role="Data Scientist – Machine Learning, Forecasting, Experimentation & LLM Evaluation",
