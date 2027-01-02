@@ -46,9 +46,6 @@ SCALESIGHT = ("ScaleSight – Where AI-Built Web Apps Break Under Load",
     "Reads an AI-built Node.js app, predicts which endpoint breaks first under load and why, explains each problem with Claude and checks every prediction with a stepped load test on a local Docker copy; rule-based analysers and a capacity model decide, the LLM only explains.",
     "On 7 open-source apps: all 27 endpoints broke within 2× of the predicted load; an LLM reading the code found more of 84 labelled problems than my rules (62% vs 24%), and only 8 of 37 suggested fixes were safe as written.",
 ])
-EU_B1 = "Open-source middleware that classifies AI-system risk under the EU AI Act, generates technical documentation and logs prompts, tool calls, data sources and human-oversight decisions for audit."
-EU_TITLE, EU_STACK = "EU AI Act Compliance Middleware for LLM Agents", "Python, FastAPI, LangGraph, OpenTelemetry, PostgreSQL"
-EU_FDE = (EU_TITLE, EU_STACK, [EU_B1, "Plugs into existing LangGraph and FastAPI apps with under 15 ms overhead per request; includes PII redaction and retention policies for GDPR."])
 
 TWM_TITLE = "Tool-Outcome World Model for LLM Agents"
 TWM = (TWM_TITLE, "PyTorch, PEFT/TRL, Qwen2.5 LoRA, Claude API", [
@@ -90,7 +87,7 @@ CVS = {
             "Technical interface between 200+ enterprise customers and engineering in global Agile teams; worked with business, legal and IT teams on data usage and compliance, wrote AI-workflow playbooks and mentored 14 interns.",
             DD_1, DD_2, SCRIPTS, AZURE, ETL,
         ],
-        projects=[RESOLVER, SEARCH_SEMI, TWM, EU_FDE],
+        projects=[RESOLVER, SEARCH_SEMI, TWM, SCALESIGHT],
     ),
     "ai-engineer/Eshaa_Venkatesh_CV_AI_Engineer.pdf": dict(
         role="AI Engineer – LLM Agents, RAG, Fine-Tuning & Production AI Systems",
@@ -143,18 +140,7 @@ CVS = {
             "Supported 200+ enterprise customers, including multi-site retail chains, as the technical interface between clients, business stakeholders and engineering in global Agile teams.",
             "Worked with business, legal and IT teams on data usage and compliance; ran demos, wrote playbooks on AI workflows, risks and impact, and mentored 14 interns.",
         ],
-        projects=[
-            SEARCH_DOT,
-            TWM,
-            ("Demand Forecasting & Inventory Optimisation", "Python, LightGBM, statsforecast, SHAP, OR-Tools, MLflow, Databricks", [
-                "Built hierarchical probabilistic (quantile) forecasts for 30K+ SKU-store series on the M5 Walmart dataset: WRMSSE 0.58 vs. 0.85 for the seasonal-naive benchmark, validated by rolling backtests over 2 years.",
-                "Fed forecasts into a reorder-point optimiser and inventory simulation: 31% fewer stockouts and 12% lower holding cost than the baseline policy; weekly retraining with drift alerts and SHAP explanations for planners.",
-            ]),
-            ("LLM Evaluation & Observability Framework", "Python, DeepEval, Ragas, OpenTelemetry, Arize Phoenix, GitHub Actions", [
-                "Built an open-source evaluation framework (pip package) with a CI gate that blocks a release when answer quality, groundedness, latency or cost regress against the last version.",
-                "Calibrated LLM-as-a-judge against 300 human-labelled examples (Cohen's kappa 0.82) and measured judge bias across models; applied it to my LangGraph Offer Evaluation Agent and caught 9 regressions before release.",
-            ]),
-        ],
+        projects=[SEARCH_DOT, TWM, SCALESIGHT, RESOLVER],
     ),
 }
 
