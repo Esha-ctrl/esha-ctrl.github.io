@@ -1,4 +1,4 @@
-"""Source for my five CVs (Forward Deployed Engineer, AI Engineer, Data Scientist, Data Engineer, AI Automation Engineer).
+"""Source for my six CVs (Forward Deployed Engineer, AI Engineer, Data Scientist, Data Engineer, AI Automation Engineer, AI Agent Manager).
 
 Writes one HTML file per CV into the given folder; print each to PDF with Edge or Chrome, e.g.
     python cv/build_cv.py cv
@@ -199,6 +199,34 @@ CVS = {
             "Supported 200+ enterprise customers as technical interface between clients, business and engineering; worked with legal and IT on data usage and compliance; ran demos, wrote AI-workflow playbooks and mentored 14 interns.",
         ],
         projects=[RESOLVER, SEARCH_DOT, TWM, SCALESIGHT],
+    ),
+    "ai-agent-manager/Eshaa_Venkatesh_CV_AI_Agent_Manager.pdf": dict(
+        role="AI Agent Manager – Agent Workflows, Evaluation, Guardrails & Adoption",
+        summary="AI automation engineer with nearly 4 years of experience turning manual processes into reliable automated workflows, now focused on building and running AI agents. At Capmont I find use cases with departments and ship LLM agents that act through APIs and MCP servers, with evaluations, guardrails and a person in the loop for cases the agent should not decide alone, and I drive company-wide AI adoption. In my own projects I measure whether agents can be trusted: 0 unsafe actions across 40 prompt-injection attacks, and unsafe actions cut from 15% to 0% with reliable harm prediction. At Blue Yonder I built Data Doctor, which automatically reprocessed recoverable data failures across 100+ customer environments, and automation tools that saved 25+ hours of manual work per week. I work with Claude Code every day.",
+        skills=[
+            ("AI agents", "LLM agents with tool calling, multi-agent systems (supervisor and specialists), MCP servers and connectors, LangGraph, LangChain, human-in-the-loop approval, intent detection; Claude, OpenAI, Gemini, Azure AI"),
+            ("Agent evaluation and safety", "held-out eval sets, LLM-as-a-judge, prompt-injection testing, policy engines and single-use approval tokens, least-privilege tool access, audit trails, Langfuse, Arize Phoenix"),
+            ("Coding agents", "Claude Code, Cursor, GitHub Copilot; reviewing agent-written code with tests, CI checks and code review"),
+            ("Workflow automation", "process analysis and redesign, n8n, Apache Airflow, Control-M, Temporal, REST and webhook integrations, ERP integration (Odoo), document processing (Docling, Azure Document Intelligence)"),
+            ("Engineering", "Python (FastAPI, Pydantic, Flask, pandas), SQL, TypeScript/React, PostgreSQL, Docker, CI/CD (GitHub Actions), pytest, Git; Azure, AWS, Google Cloud"),
+            ("Governance and ways of working", "GDPR, EU AI Act; stakeholder discovery, use-case prioritisation, measuring impact (hours saved, adoption), AI enablement, playbooks and demos"),
+        ],
+        capmont=[
+            "Build LLM-powered agents (Claude, GPT, Gemini) that detect user intent and execute actions through APIs, connected data sources and MCP servers, with hand-off to a person for cases the agent should not resolve alone.",
+            "Own AI and automation projects end to end and drive company-wide AI adoption: discover use cases with departments, translate them into technical designs, build prototypes and take production-ready agents and automations live.",
+            "Design evaluation and response-safety guardrails for agents (test suites, LLM-as-a-judge, policy checks) and run A/B tests before rollout; monitor quality, latency, cost and drift in production.",
+            "Develop classification models and decision logic with confidence thresholds that decide when a request is processed automatically and when it goes to a human reviewer.",
+            "Automate document-heavy investment and operational processes with RAG, document-intelligence and knowledge-search tools that handle multilingual and noisy inputs.",
+            FLASK,
+        ],
+        by_role="Automation Engineer – Technical Consultant, Cloud Solutions (progressed from intern)",
+        by=[
+            DD_1,
+            "Designed its automatic reprocessing of recoverable errors (duplicates, delimiter issues) across 100+ customer environments, surfacing the remaining failures with their root cause and reducing data errors by 40%.",
+            SCRIPTS, AZURE,
+            "Supported 200+ enterprise customers as technical interface between clients, business and engineering; worked with legal and IT on data usage and compliance; ran demos, wrote AI-workflow playbooks and mentored 14 interns.",
+        ],
+        projects=[RESOLVER, TWM, SCALESIGHT, SEARCH_DOT],
     ),
 }
 
