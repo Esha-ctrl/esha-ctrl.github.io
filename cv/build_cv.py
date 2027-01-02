@@ -1,4 +1,4 @@
-"""Source for my three CVs (Forward Deployed Engineer, AI Engineer, Data Scientist).
+"""Source for my five CVs (Forward Deployed Engineer, AI Engineer, Data Scientist, Data Engineer, AI Automation Engineer).
 
 Writes one HTML file per CV into the given folder; print each to PDF with Edge or Chrome, e.g.
     python cv/build_cv.py cv
@@ -141,6 +141,64 @@ CVS = {
             "Worked with business, legal and IT teams on data usage and compliance; ran demos, wrote playbooks on AI workflows, risks and impact, and mentored 14 interns.",
         ],
         projects=[SEARCH_DOT, TWM, SCALESIGHT, RESOLVER],
+    ),
+    "data-engineer/Eshaa_Venkatesh_CV_Data_Engineer.pdf": dict(
+        role="Data Engineer – Data Pipelines, Lakehouse, Streaming & Data Quality",
+        summary="Data engineer with nearly 4 years of experience building and running data pipelines and the automation around them. At Blue Yonder I maintained and optimised ETL pipelines for warehouse and transportation systems processing 500K+ records daily (~40% faster analytics), built Data Doctor, a Python system that tracked every record through staging, ingestion and validation and automatically reprocessed recoverable failures across 100+ customer environments, and executed an Azure cloud migration. At Capmont I build the Python and SQL pipelines and integrations behind ML and LLM systems in production. Strong in Python, SQL, Airflow, Spark, dbt and cloud data platforms.",
+        skills=[
+            ("Languages", "Python (pandas, PySpark, Pydantic, FastAPI), SQL, Bash"),
+            ("Data platforms and storage", "Databricks, Delta Lake, Apache Iceberg, Snowflake, PostgreSQL, DuckDB; data modelling (star schema, medallion architecture)"),
+            ("Pipelines and orchestration", "ETL/ELT, Apache Airflow, Control-M, Dagster, dbt, Apache Kafka, Spark Structured Streaming, batch and streaming processing, n8n"),
+            ("Data quality and governance", "Great Expectations, dbt tests, data contracts, OpenLineage, data observability, root-cause analysis, GDPR"),
+            ("Cloud and DevOps", "Azure, AWS, Google Cloud, Terraform, Docker, Kubernetes, CI/CD (GitHub Actions), Git, pytest, REST APIs"),
+            ("AI for data", "LLM agents for root-cause analysis, text-to-SQL, document extraction, RAG, embeddings, vector search, MLflow"),
+            ("Ways of working", "stakeholder discovery, global Agile teams, documentation and playbooks, Claude Code, Cursor, code review"),
+        ],
+        capmont=[
+            "Maintain Python and SQL pipelines for model training and evaluation, and integrate APIs, databases and connected data sources into AI applications through MCP servers.",
+            "Build document-intelligence and knowledge-search pipelines that ingest multilingual, noisy documents for investment and operational processes, with embeddings and vector search.",
+            "Operationalise ML and AI models (OpenAI, Azure AI, Google Cloud ML) with production monitoring for quality, latency, cost and drift.",
+            FLASK,
+            "Own data and AI projects end to end: analyse processes with stakeholders, translate them into technical designs, build prototypes and take production-ready applications live.",
+            "Build LLM agents and classification logic with confidence thresholds that automate requests and hand uncertain cases to a human reviewer.",
+        ],
+        by_role="Data Engineer – Technical Consultant, Cloud Solutions (progressed from intern)",
+        by=[
+            "Maintained and optimised ETL pipelines orchestrated with Control-M on Azure for warehouse (WMS) and transportation (TMS) systems processing 500K+ records daily, improving analytics performance by ~40%.",
+            "Built and owned Data Doctor, a Python data-quality system that ran within scheduled job windows, tracked every record through staging, ingestion, validation and hand-off to downstream applications, and identified which records failed, where and why.",
+            "Designed its automatic reprocessing of recoverable errors (duplicates, delimiter issues) across 100+ customer environments, surfacing the remaining failures with their root cause and reducing data errors by 40%.",
+            AZURE, SCRIPTS,
+            "Supported 200+ enterprise customers with installation, configuration and escalations; worked with business, legal and IT teams on data usage and compliance; onboarded and mentored 14 interns.",
+        ],
+        projects=[RESOLVER, SEARCH_DOT, TWM, SCALESIGHT],
+    ),
+    "ai-automation-engineer/Eshaa_Venkatesh_CV_AI_Automation_Engineer.pdf": dict(
+        role="AI Process Automation Engineer – LLM Agents, Document Processing & Workflows",
+        summary="AI automation engineer with nearly 4 years of experience turning manual business processes into reliable automated workflows. At Capmont I analyse processes with stakeholders and automate them with LLM agents that act through APIs and MCP servers, document-intelligence tools and human-in-the-loop review, and drive company-wide AI adoption. At Blue Yonder I built Data Doctor, an automated resolution system that reprocessed recoverable data failures across 100+ customer environments, and Python and SQL automation tools that became the team's standard and saved 25+ hours of manual work per week. Strong in Python, n8n, Airflow, LangGraph and API integration.",
+        skills=[
+            ("Process and workflow automation", "process analysis and redesign, n8n, Apache Airflow, Control-M, Temporal, REST and webhook integrations, ERP integration (Odoo), event-driven workflows"),
+            ("AI agents", "LLM agents with tool calling, multi-agent systems, MCP, LangGraph, LangChain, human-in-the-loop approval, intent detection; OpenAI, Claude, Gemini, Azure AI"),
+            ("Intelligent document processing", "OCR and layout-aware extraction (Docling, Azure Document Intelligence), classification with confidence thresholds, RAG, embeddings, German/English documents"),
+            ("Engineering", "Python (FastAPI, Pydantic, Flask, pandas), SQL, Bash, PostgreSQL, Docker, Kubernetes, CI/CD, pytest, Git; Azure, AWS, Google Cloud"),
+            ("Reliability and governance", "retries, idempotency, audit trails, monitoring (quality, latency, cost), LLM evaluation and guardrails, Arize Phoenix, GDPR, EU AI Act"),
+            ("Ways of working", "stakeholder discovery, requirements to technical design, AI adoption and enablement, playbooks and demos, Claude Code, Cursor, GitHub Copilot"),
+        ],
+        capmont=[
+            "Own AI and automation projects end to end and drive company-wide AI adoption: analyse processes with stakeholders, translate them into technical designs, build prototypes and take production-ready automations live.",
+            "Build LLM-powered agents (Claude, GPT, Gemini) that detect user intent and execute actions through APIs, connected data sources and MCP servers, with hand-off to a person for cases the agent should not resolve alone.",
+            "Automate document-heavy investment and operational processes with RAG, document-intelligence and knowledge-search tools that handle multilingual and noisy inputs.",
+            "Develop classification models and decision logic with confidence thresholds that decide when a request is processed automatically and when it goes to a human reviewer.",
+            "Design evaluation and response-safety guardrails for automations (test suites, LLM-as-a-judge, policy checks) and run A/B tests before rollout; monitor quality, latency, cost and drift in production.",
+            FLASK,
+        ],
+        by_role="Automation Engineer – Technical Consultant, Cloud Solutions (progressed from intern)",
+        by=[
+            DD_1,
+            "Designed its automatic reprocessing of recoverable errors (duplicates, delimiter issues) across 100+ customer environments, surfacing the remaining failures with their root cause and reducing data errors by 40%.",
+            SCRIPTS, AZURE, ETL,
+            "Supported 200+ enterprise customers as technical interface between clients, business and engineering; worked with legal and IT on data usage and compliance; ran demos, wrote AI-workflow playbooks and mentored 14 interns.",
+        ],
+        projects=[RESOLVER, SEARCH_DOT, TWM, SCALESIGHT],
     ),
 }
 
